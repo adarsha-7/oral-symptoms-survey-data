@@ -1,0 +1,37 @@
+feature,description,unweighted,weighted,unweighted_rank,weighted_rank,rank_shift
+mhx3,Financial stress,0.21209596,0.1164694,1,7,-6
+age,Age,0.17602174,0.2225813,2,1,1
+p7,Walks/bicycles for travel,0.17223196,0.15990475,3,3,0
+m15,Hip circumference,0.13745205,0.15317333,4,4,0
+sedentary_minutes,Sedentary time,0.1363196,0.12769842,5,6,-1
+avg_hr,Heart rate,0.1025874,0.093344845,6,11,-5
+c4,Years of schooling,0.09752667,0.19388954,7,2,5
+m12,Weight,0.09577891,0.113363594,8,8,0
+sex,Sex (male),0.09288544,0.069882296,9,15,-6
+bmi,BMI,0.0868578,0.057562925,10,19,-9
+o10,Uses toothpaste,0.08602897,0.14866236,11,5,6
+d7,Processed/salty food freq.,0.081707954,0.09519646,12,10,2
+c8_6.0,Homemaker,0.07765716,0.028545128,13,30,-17
+b8,Total cholesterol,0.06571104,0.053673975,14,20,-6
+avg_dbp,Diastolic BP,0.06555711,0.07658466,15,14,1
+t8,Ever smoked,0.061508518,0.043081578,16,24,-8
+d3,"Vegetable intake, days/wk",0.05590934,0.022628045,17,31,-14
+glucose,Blood glucose,0.053151444,0.06560876,18,16,2
+avg_sbp,Systolic BP,0.052934635,0.10391456,19,9,10
+p1,Vigorous work activity,0.05036567,0.06195764,20,18,2
+p4,Moderate work activity,0.04741535,0.05043582,21,22,-1
+b14,Urinary sodium,0.046055775,0.06413832,22,17,5
+c6_3,Disadvantaged Tarai caste group,0.043467954,0.029161584,23,29,-6
+p13,Moderate recreational activity,0.04217384,0.031964224,24,28,-4
+m11,Height,0.038316432,0.077353,25,13,12
+a4,Drinking frequency,0.037258793,0.089485444,26,12,14
+smoking_duration,Smoking duration,0.034996193,0.05353459,27,21,6
+m14,Waist circumference,0.03467286,0.035973895,28,26,2
+o9,Teeth-cleaning frequency,0.027243149,0.0403673,29,25,4
+c9x1,Household size,0.026901728,0.04414787,30,23,7
+d1,"Fruit intake, days/wk",0.025246417,0.032951493,31,27,4
+d2,Fruit servings/day,0.019338027,0.020147154,32,32,0
+d4,Vegetable servings/day,0.014727913,0.015473068,33,35,-2
+mhx1,Work/business stress,0.014585207,0.019013327,34,33,1
+mhx2,Home stress,0.008466056,0.016880397,35,34,1
+t3,Age started smoking,0.005756182,0.0064740917,36,36,0
