@@ -109,7 +109,7 @@ def fit_preprocessor(train_df):
     #    are rounded back to the nearest valid integer after imputation).
     mice_cols = CONTINUOUS_COLS + ORDINAL_COLS
     mice_imputer = IterativeImputer(
-        estimator=BayesianRidge(), max_iter=10, random_state=RANDOM_STATE
+        estimator=BayesianRidge(), max_iter=20, random_state=RANDOM_STATE
     )
     mice_imputer.fit(train_df[mice_cols])
 
