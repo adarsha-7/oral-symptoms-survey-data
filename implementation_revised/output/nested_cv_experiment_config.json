@@ -1,0 +1,129 @@
+{
+    "random_state": 42,
+    "n_outer_splits": 5,
+    "n_inner_splits": 3,
+    "imbalance_methods": [
+        "none",
+        "class_weight",
+        "smoteenn"
+    ],
+    "models": {
+        "LogisticRegression": {
+            "param_grid": {
+                "C": [
+                    0.001,
+                    0.01,
+                    0.1,
+                    1,
+                    10,
+                    50,
+                    100
+                ]
+            },
+            "supports_class_weight": true
+        },
+        "SVM": {
+            "param_grid": {
+                "C": [
+                    0.001,
+                    0.01,
+                    0.1,
+                    1,
+                    10,
+                    100
+                ],
+                "gamma": [
+                    "scale",
+                    0.01,
+                    0.1,
+                    1
+                ]
+            },
+            "supports_class_weight": true
+        },
+        "RandomForest": {
+            "param_grid": {
+                "n_estimators": [
+                    100,
+                    300,
+                    500
+                ],
+                "max_depth": [
+                    10,
+                    20,
+                    30,
+                    50
+                ],
+                "min_samples_split": [
+                    5,
+                    10,
+                    20
+                ],
+                "min_samples_leaf": [
+                    2,
+                    4,
+                    8
+                ]
+            },
+            "supports_class_weight": true
+        },
+        "XGBoost": {
+            "param_grid": {
+                "n_estimators": [
+                    100,
+                    300,
+                    500
+                ],
+                "max_depth": [
+                    3,
+                    5,
+                    7
+                ],
+                "learning_rate": [
+                    0.005,
+                    0.01,
+                    0.05
+                ],
+                "subsample": [
+                    0.5,
+                    0.8,
+                    1.0
+                ],
+                "colsample_bytree": [
+                    0.5,
+                    0.8,
+                    1.0
+                ]
+            },
+            "supports_class_weight": false
+        },
+        "LightGBM": {
+            "param_grid": {
+                "n_estimators": [
+                    100,
+                    300,
+                    500
+                ],
+                "max_depth": [
+                    6,
+                    9
+                ],
+                "learning_rate": [
+                    0.005,
+                    0.01
+                ],
+                "subsample": [
+                    0.5,
+                    0.8,
+                    1.0
+                ],
+                "colsample_bytree": [
+                    0.5,
+                    0.8,
+                    1.0
+                ]
+            },
+            "supports_class_weight": true
+        }
+    }
+}
