@@ -1,0 +1,37 @@
+raw_var,label,type,overall,no_oral_symptoms,oral_symptoms,p_value
+age,"Age, years",mean (SD),40.0 (14.1),39.2 (14.0),43.8 (14.0),1.6571254482455824e-16
+b14,"Urinary sodium, mmol/L",mean (SD),122.9 (81.2),122.0 (82.0),126.4 (77.5),0.19615484136654876
+bmi,"Body mass index, kg/m\textsuperscript{2}",mean (SD),23.2 (4.4),23.2 (4.5),22.9 (4.2),0.11125516160887398
+m15,"Hip circumference, cm",mean (SD),90.2 (16.8),90.1 (17.8),90.8 (11.2),0.16862863236030112
+m12,"Weight, kg",mean (SD),55.6 (11.5),55.9 (11.5),54.3 (11.3),0.0005005948233498148
+avg_hr,"Average heart rate, bpm",mean (SD),80.1 (11.6),80.5 (11.7),78.4 (11.0),2.7704984771841618e-06
+avg_sbp,"Average systolic BP, mmHg",mean (SD),125.3 (18.0),125.0 (17.6),126.6 (19.4),0.03389749780129772
+m11,"Height, cm",mean (SD),154.9 (8.5),155.1 (8.6),153.7 (8.2),1.2270416769731591e-05
+sedentary_minutes,"Sedentary time, min/day",mean (SD),211.9 (187.7),219.5 (192.0),177.3 (162.1),1.4794012551460004e-10
+c4,Years of schooling,mean (SD),5.0 (4.9),5.3 (4.9),3.8 (4.7),1.1893911593626393e-14
+avg_dbp,"Average diastolic BP, mmHg",mean (SD),82.8 (11.0),82.7 (11.1),83.5 (10.9),0.046296533548517094
+glucose,"Blood glucose, mg/dL",mean (SD),93.3 (27.8),93.3 (27.4),93.6 (29.5),0.7515461302727088
+m14,"Waist circumference, cm",mean (SD),81.0 (16.9),81.0 (17.7),81.0 (12.3),0.9316304906790036
+b8,"Total cholesterol, mg/dL",mean (SD),144.5 (38.6),144.5 (39.1),144.6 (36.0),0.9383013739249715
+c9x1,"Household size, persons",mean (SD),4.2 (2.4),4.2 (2.4),4.2 (2.2),0.528664395511977
+d1,"Fruit intake, days/week",mean (SD),2.1 (1.9),2.2 (2.0),1.9 (1.9),7.536161029082544e-05
+d2,Fruit servings/day,mean (SD),1.1 (0.9),1.1 (0.9),1.0 (0.9),0.010781794029732363
+d7,Processed/high-salt food frequency,mean (SD),3.5 (1.0),3.5 (1.0),3.5 (0.9),0.6306990029140244
+d3,"Vegetable intake, days/week",mean (SD),5.9 (1.6),6.0 (1.5),5.7 (1.7),2.8882665710291114e-05
+d4,Vegetable servings/day,mean (SD),1.7 (0.9),1.7 (0.9),1.7 (0.8),0.07590206728888074
+smoking_duration,"Smoking duration, years",mean (SD),5.2 (12.5),4.6 (11.7),8.0 (15.4),7.971406942294323e-09
+t3,"Age started smoking, years",mean (SD),3.5 (7.7),3.3 (7.5),4.6 (8.3),6.965360329761353e-05
+a4,"Frequency of drinking, past 12 months",mean (SD),0.9 (1.8),0.8 (1.8),1.0 (1.9),0.00866802266734449
+o9,Frequency of teeth cleaning,mean (SD),5.8 (1.0),5.8 (0.9),5.7 (1.0),0.015056055101273757
+mhx1,Work/business stress,mean (SD),1.7 (0.6),1.6 (0.6),1.8 (0.6),6.500393219600585e-07
+mhx2,General stress at home,mean (SD),1.7 (0.6),1.7 (0.6),1.8 (0.6),6.822585759276218e-07
+p7=1,Walks/bicycles for travel,n (%),3738 (83.3),2993 (81.4),745 (92.4),3.120778863197306e-14
+o10=1,Uses toothpaste,n (%),3918 (87.4),3184 (86.5),734 (91.1),0.0005815070554264261
+mhx3=1,Severe financial stress/unemployment,n (%),1625 (36.2),1207 (32.8),418 (51.9),3.2515815722117355e-24
+c8=5,Work status: Student,n (%),328 (7.3),303 (8.2),25 (3.1),5.85590536010497e-07
+c8=6,Work status: Homemaker,n (%),2516 (56.1),1973 (53.7),543 (67.5),1.437396322573049e-12
+sex=1,Sex: male,n (%),1584 (35.3),1354 (36.8),230 (28.5),1.0480050107532486e-05
+t8=1,Ever smoked in the past,n (%),1231 (27.4),927 (25.2),304 (37.7),7.471110933848378e-13
+p1=1,Vigorous-intensity work activity,n (%),2116 (47.2),1653 (44.9),463 (57.4),1.4892750913826233e-10
+p13=1,Moderate-intensity recreational activity,n (%),717 (16.0),628 (17.1),89 (11.0),2.966237925343092e-05
+p4=1,Moderate-intensity work activity,n (%),3728 (83.1),3006 (81.7),722 (89.6),8.72332832682675e-08
